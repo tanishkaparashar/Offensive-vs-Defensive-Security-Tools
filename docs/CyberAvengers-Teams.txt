@@ -1,0 +1,15 @@
+THE CYBER AVENGERS - TEAM STRUCTURE
+
+=== OFFENSIVE TEAM ===
+1. Abhishek Raj - Keylogger Development Lead
+2. Dev Kumar - Code Implementation & Testing
+3. Riya Tomar - Documentation & UI Design
+
+=== DEFENSIVE TEAM ===
+1. Abhay Pratap Singh - Detection System Lead
+2. Shritika - Real-time Monitoring & Analysis
+3. Tanishka Parashar - Auto-Termination & Mitigation
+
+PROJECT: Keylogger vs Host-based Detection System
+Lab Environment: Isolated Ubuntu VM
+Date: October 2025
